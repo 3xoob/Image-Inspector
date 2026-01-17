@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-inspector"
+version = "0.1.0"
+description = "CLI tool for extracting image metadata and detecting hidden data."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.0.0"]
+
+[project.scripts]
+image-inspector = "image_inspector:main"
