@@ -58,8 +58,6 @@ application-local.yaml
 *.db
 *.sqlite
 *.sqlite3
-*.sql
-*.sql.gz
 *.dump
 *.bak
 # Dependencies
@@ -69,7 +67,6 @@ venv/
 # Build output
 out/
 target/
-bin/
 obj/
 .next/
 .nuxt/
